@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="webrtc_perf_scorm" version="1.0"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>CAM 1.3</schemaversion>
+  </metadata>
+  <organizations default="llm_for_companies_course">
+    <organization identifier="llm_for_companies_course">
+      <title>Исследование технологий чат-ботов и виртуальных ассистентов для автоматизации работы с административными сервисами внутри компаний</title>
+      <item identifier="llm_for_companies_course_sco" identifierref="llm_for_companies_course_ref">
+        <title>Слайды и тест</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="llm_for_companies_course_ref"
+              type="webcontent"
+              href="index.html"
+              adlcp:scormtype="sco">
+      <file href="apiwrapper.js"/>
+      <file href="index.html"/>
+      <file href="styles.css"/>
+      <file href="app.js"/>
+    </resource>
+  </resources>
+</manifest>

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Исследование технологий чат-ботов и виртуальных ассистентов</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="text/javascript" src="apiwrapper.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <div>
+        <div class="eyebrow">SCORM пакет</div>
+        <h1>Исследование технологий чат-ботов и виртуальных ассистентов для автоматизации работы с административными сервисами внутри компаний</h1>
+        <div class="badge" id="learner-badge">Слушатель: <span id="learner-name">локальный просмотр</span></div>
+      </div>
+      <div class="meta">
+        <div class="scoreboard">
+          <div><strong>Слайды:</strong> <span id="score-slides">0</span>/<span id="score-slides-total">63</span></div>
+          <div><strong>Тест:</strong> <span id="score-test">0</span>/<span id="score-test-total">37</span></div>
+          <div><strong>Итого:</strong> <span id="score-total">0</span>/100</div>
+          <div><strong>Статус:</strong> <span id="score-status">нужно 85+</span></div>
+        </div>
+        <div class="note">Слайды дают 1, 2, 4, 8, 16 и 32 балла. Тест дает 37 баллов.</div>
+      </div>
+    </header>
+
+    <nav class="slide-nav" id="slide-nav"></nav>
+
+    <main class="stage">
+      <section class="slide active" data-slide="1" data-type="info" data-points="1">
+        <div class="slide-head">
+          <span>Слайд 1 из 6</span>
+          <span>1 балл</span>
+        </div>
+        <h2>Информация о курсе</h2>
+        <div class="card">
+          <p><strong>Автор курса:</strong> Лебедев Иван</p>
+          <p><strong>Группа:</strong> P4208</p>
+          <p><strong>Название курса:</strong> Исследование технологий чат-ботов и виртуальных ассистентов для автоматизации работы с административными сервисами внутри компаний</p>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" data-complete>Засчитать слайд (1 балл)</button>
+        </div>
+      </section>
+
+      <section class="slide" data-slide="2" data-type="info" data-points="2">
+        <div class="slide-head">
+          <span>Слайд 2 из 6</span>
+          <span>2 балла</span>
+        </div>
+        <h2>Что в основе? Ключевая технология – LLM</h2>
+        <div class="card">
+          <h3>Большие языковые модели (LLM) – «Мозг» современного помощника</h3>
+          <p><strong>Простое определение:</strong> LLM – это искусственный интеллект, обученный на огромных объемах текста. Он умеет понимать, генерировать и предсказывать текст, общаясь почти как человек.</p>
+          <p><strong>Аналогия для понимания:</strong> Очень начитанный и быстрый стажер, который знает ответы на миллионы вопросов и может формулировать мысли в связный текст.</p>
+          <p><strong>Примеры названий:</strong> GPT, Gemini, Claude, Llama и другие.</p>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" data-complete>Засчитать слайд (2 балла)</button>
+        </div>
+      </section>
+
+      <section class="slide" data-slide="3" data-type="info" data-points="4">
+        <div class="slide-head">
+          <span>Слайд 3 из 6</span>
+          <span>4 балла</span>
+        </div>
+        <h2>От LLM к помощнику: Что такое чат-бот и виртуальный ассистент?</h2>
+        <div class="card">
+          <h3>Чат-бот vs. Виртуальный ассистент: В чем разница для бизнеса?</h3>
+          
+          <div class="grid">
+            <div class="card" style="--delay: 0.05s">
+              <h4>Чат-бот (простой):</h4>
+              <p><strong>Что это:</strong> Программа с четким сценарием (дерево диалога). Реагирует на ключевые слова.</p>
+              <p><strong>Пример в компании:</strong> "Заказать канцелярию" → бот задает вопросы по форме: "Что? Сколько? Куда доставить?".</p>
+            </div>
+            
+            <div class="card" style="--delay: 0.1s">
+              <h4>Виртуальный ассистент (на основе LLM, «умный»):</h4>
+              <p><strong>Что это:</strong> Система на основе LLM, которая понимает смысл, контекст и может вести свободный диалог.</p>
+              <p><strong>Пример в компании:</strong> Сотрудник пишет: "Мне нужно организовать совещание с отделом маркетинга в четверг, забронируй переговорку и отправь приглашения". Ассистент сам понимает суть запроса и выполняет несколько действий.</p>
+            </div>
+          </div>
+          
+          <div class="conclusion" style="margin-top: 20px; padding: 15px; background: #f8f9fa; border-radius: 8px; border-left: 4px solid #007bff;">
+            <strong>Вывод:</strong> Для сложных административных задач внутри компании предпочтительнее виртуальные ассистенты на базе LLM.
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" data-complete>Засчитать слайд (4 балла)</button>
+        </div>
+      </section>
+
+      <section class="slide" data-slide="4" data-type="info" data-points="8">
+        <div class="slide-head">
+          <span>Слайд 4 из 6</span>
+          <span>8 баллов</span>
+        </div>
+        <h2>Зачем это компании? Преимущества внедрения</h2>
+        <div class="card">
+          <h3>Выгоды от автоматизации административных процессов</h3>
+          
+          <div class="grid">
+            <div class="card" style="--delay: 0.05s">
+              <h4>Экономия времени и денег</h4>
+              <ul>
+                <li>Снижение нагрузки на HR, IT-поддержку, административный отдел.</li>
+                <li>Сотрудники не тратят время на поиск информации или заполнение форм.</li>
+              </ul>
+            </div>
+            
+            <div class="card" style="--delay: 0.1s">
+              <h4>Повышение эффективности</h4>
+              <ul>
+                <li>Круглосуточная доступность (отвечает на вопросы о льготах, отпусках, политиках компании в любое время).</li>
+                <li>Мгновенные ответы на типовые вопросы.</li>
+              </ul>
+            </div>
+            
+            <div class="card" style="--delay: 0.15s">
+              <h4>Стандартизация и снижение ошибок</h4>
+              <ul>
+                <li>Единый источник точных ответов (по версии компании).</li>
+                <li>Автоматическое заполнение документов и заявок без опечаток.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" data-complete>Засчитать слайд (8 баллов)</button>
+        </div>
+      </section>
+
+      <section class="slide" data-slide="5" data-type="info" data-points="16">
+        <div class="slide-head">
+          <span>Слайд 5 из 7</span>
+          <span>16 баллов</span>
+        </div>
+        <h2>Где именно применять? Примеры задач в компании</h2>
+        <div class="card">
+          <h3>Практические сценарии использования</h3>
+          
+          <div class="grid">
+            <div class="card" style="--delay: 0.05s">
+              <h4>Служба HR и onboarding</h4>
+              <ul>
+                <li>Ответы на вопросы о корпоративной информации о медицине, отпуске, корпоративной культуре.</li>
+                <li>Помощь в оформлении больничных и отпусков.</li>
+                <li>Проведение первичного инструктажа для новичков.</li>
+              </ul>
+            </div>
+            
+            <div class="card" style="--delay: 0.1s">
+              <h4>IT-поддержка и администрация</h4>
+              <ul>
+                <li>Сброс паролей, заявка на ПО или технику.</li>
+                <li>Бронирование переговорок, заказ билетов и гостиниц.</li>
+                <li>Заказ канцелярии, отчет о расходах.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" data-complete>Засчитать слайд (16 баллов)</button>
+        </div>
+      </section>
+
+      <section class="slide" data-slide="6" data-type="info" data-points="32">
+        <div class="slide-head">
+          <span>Слайд 6 из 7</span>
+          <span>32 балла</span>
+        </div>
+        <h2>Как внедрить? Основные шаги</h2>
+        <div class="card">
+          <h3>Путь от идеи к рабочему помощнику</h3>
+          
+          <div class="grid">
+            <div class="card" style="--delay: 0.05s">
+              <h4>1. Анализ</h4>
+              <p>Выявить самые частые и рутинные запросы в службу поддержки/администрацию.</p>
+              
+              <h4>2. Выбор платформы</h4>
+              <p>Решить: строить своего ассистента (сложнее) или использовать готовые low-code/no-code решения (быстрее).</p>
+            </div>
+            
+            <div class="card" style="--delay: 0.1s">
+              <h4>3. Обучение и интеграция</h4>
+              <p>"Научить" ассистента на внутренних документах компании (регламенты, FAQ, база знаний). Подключить к корпоративным системам (календарь, система обработки заявок).</p>
+              
+              <h4>4. Запуск и развитие</h4>
+              <p>Пилотный запуск в одном отделе → сбор обратной связи → доработка → масштабирование.</p>
+            </div>
+          </div>
+          
+          <div class="conclusion" style="margin-top: 20px; padding: 15px; background: #f8f9fa; border-radius: 8px; border-left: 4px solid #007bff;">
+            <strong>Финальный акцент:</strong> Это не замена людям, а их мощный инструмент для освобождения от рутины.
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" type="button" data-complete>Засчитать слайд (32 балла)</button>
+        </div>
+      </section>
+
+      <section class="slide" data-slide="7" data-type="test" data-points="37">
+        <div class="slide-head">
+          <span>Слайд 7 из 7</span>
+          <span>Тест 37 баллов</span>
+        </div>
+        <h2>Проверка знаний</h2>
+        
+        <div class="quiz" id="quiz">
+          <div class="question" data-question="1" data-points="7.4" data-correct="б">
+            <p>1. Что такое LLM в контексте виртуальных ассистентов?</p>
+            <label><input type="radio" name="q1" value="а"> а) Линейная логическая матрица</label><br>
+            <label><input type="radio" name="q1" value="б"> б) Большая языковая модель, способная понимать и генерировать текст</label><br>
+            <label><input type="radio" name="q1" value="в"> в) Локальная лицензия на Microsoft</label><br>
+            <label><input type="radio" name="q1" value="г"> г) Язык программирования для ботов</label>
+          </div>
+
+          <div class="question" data-question="2" data-points="7.4" data-correct="в">
+            <p>2. Чем виртуальный ассистент на базе LLM принципиально отличается от простого чат-бота?</p>
+            <label><input type="radio" name="q2" value="а"> а) У него более красивый интерфейс</label><br>
+            <label><input type="radio" name="q2" value="б"> б) Он работает только с текстом, а не с голосом</label><br>
+            <label><input type="radio" name="q2" value="в"> в) Он понимает смысл и контекст запроса, а не только ключевые слова</label><br>
+            <label><input type="radio" name="q2" value="г"> г) Он дешевле в разработке</label>
+          </div>
+
+          <div class="question" data-question="3" data-points="7.4" data-correct="б">
+            <p>3. Какой из перечисленных сценариев НЕ является типичным для применения виртуального помощника в административной работе компании?</p>
+            <label><input type="radio" name="q3" value="а"> а) Автоматическое бронирование командировок и переговорок</label><br>
+            <label><input type="radio" name="q3" value="б"> б) Проведение стратегических сессий по планированию</label><br>
+            <label><input type="radio" name="q3" value="в"> в) Ответы сотрудникам на вопросы о корпоративных льготах</label><br>
+            <label><input type="radio" name="q3" value="г"> г) Помощь в сбросе пароля от учетной записи</label>
+          </div>
+
+          <div class="question" data-question="4" data-points="7.4" data-correct="в">
+            <p>4. Что является первым практическим шагом к внедрению такого помощника в компании?</p>
+            <label><input type="radio" name="q4" value="а"> а) Немедленная покупка самого дорогого ПО</label><br>
+            <label><input type="radio" name="q4" value="б"> б) Увольнение половины административного персонала</label><br>
+            <label><input type="radio" name="q4" value="в"> в) Анализ самых частых рутинных запросов в службы поддержки</label><br>
+            <label><input type="radio" name="q4" value="г"> г) Обучение всех сотрудников программированию</label>
+          </div>
+
+          <div class="question" data-question="5" data-points="7.4" data-correct="в">
+            <p>5. Основное преимущество использования LLM-ассистента для стандартизации процессов — это...</p>
+            <label><input type="radio" name="q5" value="а"> а) Полная замена человеческого контроля</label><br>
+            <label><input type="radio" name="q5" value="б"> б) Предоставление каждому сотруднику уникальных ответов</label><br>
+            <label><input type="radio" name="q5" value="в"> в) Обеспечение единого и точного источника информации по регламентам компании</label><br>
+            <label><input type="radio" name="q5" value="г"> г) Возможность игнорировать корпоративные правила</label>
+          </div>
+
+          <div class="actions" style="margin-top: 20px;">
+            <button class="btn btn-primary" type="button" id="check-quiz">Проверить тест</button>
+            <div id="quiz-result" style="margin-top: 15px; font-weight: bold;"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="controls">
+      <button class="btn btn-ghost" type="button" id="prev-slide">Назад</button>
+      <div class="progress">
+        <div class="progress-fill" id="progress-fill"></div>
+        <div class="progress-text" id="progress-text">Слайд 1 из 7</div>
+      </div>
+      <button class="btn btn-primary" type="button" id="next-slide">Далее</button>
+      <button class="btn btn-danger" type="button" id="finish-btn" style="margin-left: 10px;">Завершить</button>
+    </footer>
+    
+    <div class="modal" id="finish-modal">
+      <div class="modal-content">
+        <h3>Завершение попытки</h3>
+        <p>Вы уверены, что хотите завершить попытку? После завершения вы не сможете изменить ответы.</p>
+        <div class="modal-actions">
+          <button class="btn btn-ghost" id="cancel-finish">Отмена</button>
+          <button class="btn btn-primary" id="confirm-finish">Завершить</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
